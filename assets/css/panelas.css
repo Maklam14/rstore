@@ -1,0 +1,221 @@
+/* -------------------- */
+/* RESET SIMPLES        */
+/* -------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: #f8f8f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* -------------------- */
+/* CONTAINER            */
+/* -------------------- */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* -------------------- */
+/* HEADER               */
+/* -------------------- */
+.header {
+  width: 100%;
+  background: #ff9c67; /* sua cor laranja */
+}
+
+.header-content {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.logo-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo img {
+  height: 60px;
+  margin-bottom: 8px;
+}
+
+.endereco {
+  font-size: 1.1rem;
+  color: #000000;
+}
+/* produtos */
+
+
+
+.produto-page {
+  padding: 50px 0;
+}
+
+.produto-detalhes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.produto-img img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 6px;
+}
+
+.produto-info {
+  max-width: 500px;
+}
+
+.produto-info h1 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.produto-info .preco {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.descricao {
+  color: #555;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+/* botoes */
+
+.produto-info .btn {
+  display: inline-block;
+  padding: 14px 25px;
+  background: #111;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-decoration: none;
+  margin-bottom: 25px;
+}
+
+.produto-info .btn:hover {
+  background: #1ebe5d;
+}
+/* -------------------- */
+/* FOOTER               */
+/* -------------------- */
+.footer {
+  background: #fff;
+  padding: 20px 0;
+  text-align: center;
+  border-top: 1px solid #e5e5e5;
+  margin-top: 40px;
+}
+
+/* -------------------- */
+/* GALERIA / CARROSSEL  */
+/* -------------------- */
+
+.galeria {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+
+.galeria-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.galeria-item {
+  width: 100%;
+  display: none;
+}
+
+.galeria-item.ativo {
+  display: block;
+}
+
+.galeria-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.4);
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  font-size: 22px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.galeria-btn.prev {
+  left: 10px;
+}
+
+.galeria-btn.next {
+  right: 10px;
+}
+
+.galeria-btn:hover {
+  background: rgba(0,0,0,0.6);
+}
+
+
+/* descricao da panela*/
+
+.descricao h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.descricao h3 {
+  margin-top: 20px;
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+
+.descricao ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.descricao ul li {
+  margin-bottom: 12px;
+  background: #f1f1f1;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.variacoes {
+  margin: 20px 0;
+}
+
+.variacoes h3 {
+  margin-bottom: 8px;
+}
+
+#cor {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}

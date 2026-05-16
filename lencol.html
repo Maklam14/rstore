@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Jogo de Lençol - R Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="assets/css/lencol.css">
+</head>
+
+<body class="page-lencol">
+  <header class="header">
+    <div class="header-content">
+      <div class="logo-area">
+        <a href="index.html" class="logo">
+          <img src="assets/img/icone.png" alt="Logo da loja">
+        </a>
+        <p class="endereco">R. José Maria Vieira, 119 - Catalão - GO</p>
+      </div>
+    </div>
+  </header>
+
+
+  <main class="produto-page">
+    <div class="container">
+      <div class="produto-detalhes">
+
+        <!-- GALERIA LENÇOL -->
+        <div class="galeria-container" id="galeria-lencol">
+          <!-- As imagens serão criadas via JS -->
+        </div>
+        <button class="galeria-btn prev" id="prev-lencol">&#10094;</button>
+        <button class="galeria-btn next" id="next-lencol">&#10095;</button>
+
+        <!-- INFO PRODUTO -->
+        <div class="produto-info">
+          <h1>Jogo de Malha Lençol 3pcs 100% Algodão</h1>
+
+          <label for="tamanho">Tamanho:</label>
+          <select id="tamanho">
+            <option value="64.90" data-tamanho="Solteiro">Solteiro</option>
+            <option value="74.90" data-tamanho="Casal">Casal</option>
+            <option value="84.90" data-tamanho="Queen">Queen</option>
+            <option value="94.90" data-tamanho="King">King</option>
+            <option value="104.90" data-tamanho="Superking">Superking</option>
+          </select>
+
+          <p class="preco">R$ 64,90</p>
+          <h3>Para Frete é cobrado um valor de R$ 10,00</h3>
+
+          <a id="btn-whats" class="btn" href="#" target="_blank">
+            Chamar no WhatsApp
+          </a>
+
+          <p class="descricao">
+            O jogo de lençol casal com 3 peças em malha 100% algodão é um produto macio e confortável, fabricado em malha, possuindo toque macio e aconchegante.
+            O conjunto possui tratamento do fio antipilling (garante durabilidade e evita que as indesejadas bolinhas se formem).
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+    <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="ano"></span> R Store —Desenvolvido por _maklam(instagram).</p>
+    </div>
+  </footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
+
+

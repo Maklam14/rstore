@@ -1,0 +1,211 @@
+/* -------------------- */
+/* RESET SIMPLES        */
+/* -------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: #f8f8f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* -------------------- */
+/* CONTAINER            */
+/* -------------------- */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* -------------------- */
+/* HEADER               */
+/* -------------------- */
+.header {
+  width: 100%;
+  background: #ff9c67;
+}
+
+.header-content {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo img {
+  height: 60px;
+  margin-bottom: 8px;
+}
+
+.endereco {
+  font-size: 1.1rem;
+  color: #000;
+}
+
+
+#galeria-frigideira {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  margin: auto;
+  overflow: hidden;
+}
+
+#galeria-frigideira img {
+  width: 100%;
+  display: none;
+  border-radius: 6px;
+}
+
+#galeria-frigideira img.ativo {
+  display: block;
+}
+
+/* Botões */
+.galeria-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+}
+
+#galeria-frigideira {
+  width: 100%;
+  max-width: 450px;
+  position: relative;
+}
+
+#galeria-frigideira img {
+  width: 100%;
+  display: none;
+  border-radius: 6px;
+}
+
+#galeria-frigideira img.ativo {
+  display: block;
+}
+
+.nav-btn {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 12px 16px;
+  font-size: 22px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nav-btn:hover {
+  background: #1ebe5d;
+}
+
+
+/* -------------------- */
+/* LAYOUT DO PRODUTO    */
+/* -------------------- */
+
+.produto-detalhes {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  margin-top: 40px;
+}
+
+.produto-info h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.produto-info select {
+  padding: 10px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  width: 200px;
+}
+
+.produto-info .preco {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.produto-info .btn {
+  display: inline-block;
+  padding: 14px 25px;
+  background: #111;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-decoration: none;
+  margin-bottom: 25px;
+}
+
+.produto-info .btn:hover {
+  background: #1ebe5d;
+}
+
+/* Descrição estilo Amazon */
+.descricao {
+  margin-top: 20px;
+  padding-left: 20px;
+  list-style-type: disc;
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.descricao li {
+  margin-bottom: 6px;
+}
+
+/* -------------------- */
+/* RESPONSIVO           */
+/* -------------------- */
+
+@media (max-width: 768px) {
+  .produto-detalhes {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .produto-info select {
+    width: 100%;
+  }
+
+  .descricao {
+    margin: auto;
+  }
+}
+
+
+/* -------------------- */
+/* FOOTER               */
+/* -------------------- */
+.footer {
+  background: #ff9c67;
+  padding: 20px 0;
+  text-align: center;
+  border-top: 1px solid #e5e5e5;
+  margin-top: 40px;
+}

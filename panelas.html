@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Jogo de Caçarolas - R Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="assets/css/panelas.css">
+</head>
+
+<body class="page-panelas">
+
+
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo-area">
+        <a href="index.html" class="logo">
+          <img src="assets/img/icone.png" alt="Logo da loja">
+        </a>
+        <p class="endereco">Rua José Maria Vieira, 119, Bairro Santa Terezinha - Catalão - GO</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- PRODUTO -->
+  <section class="produto-page">
+    <div class="container">
+
+      <div class="produto-detalhes">
+
+        <!-- GALERIA -->
+        <div class="galeria">
+          <div class="galeria-container">
+            <img src="assets/img/produtos/kitbatido1.jpg" class="galeria-item ativo">
+            <img src="assets/img/produtos/kitbatido2.jpg" class="galeria-item">
+            <img src="assets/img/produtos/kitbatido3.jpg" class="galeria-item">
+          </div>
+
+          <button class="galeria-btn prev">‹</button>
+          <button class="galeria-btn next">›</button>
+        </div>
+
+        <!-- INFO DO PRODUTO -->
+        <div class="produto-info">
+          <h1>Jogo de caçarolas 5 peças alumínio fundido</h1>
+          <p class="preco">R$ 229,90</p>
+
+          <!-- VARIAÇÕES DE COR -->
+          <div class="variacoes">
+            <h3>Escolha a cor:</h3>
+
+            <select id="cor">
+              <option value="229.90" data-cor="Alumínio Natural">
+                Alumínio Natural — R$ 229,90
+              </option>
+
+              <option value="259.90" data-cor="Preto Fosco">
+                Preto Fosco — R$ 259,90
+              </option>
+            </select>
+            <h3>Para Frete é cobrado um valor de R$ 10,00</h3>
+          </div>
+
+          <p class="descricao">
+            Jogo de caçarolas de alumínio fundido com 5 peças
+            (aviso: Apenas 2 unidades!)
+          </p>
+
+          <!-- BOTÃO WHATSAPP -->
+          <a 
+            id="btn-whats"
+            class="btn"
+            href="https://wa.me/5561994262451?text=Olá! Tenho interesse no produto: Jogo de caçarolas 5 peças alumínio fundido (Cor: Alumínio Natural)"
+            target="_blank">
+            Comprar pelo WhatsApp
+          </a>
+
+        </div>
+
+        <!-- DESCRIÇÃO COMPLETA -->
+        <div class="descricao">
+          <h2>Informações do Produto</h2>
+
+          <p><strong>Jogo de caçarolas de alumínio fundido com 5 peças</strong></p>
+
+          <p>Caçarolas nos tamanhos 16, 18, 20, 22 e 24, todas com tampa de alumínio leve e alças de madeira.</p>
+
+          <h3>Especificações Técnicas:</h3>
+
+          <ul>
+            <li><strong>Panela nº 16</strong><br>
+              Capacidade: 1,300 L<br>
+              Boca: 16 cm<br>
+              Altura: 8,3 cm
+            </li>
+
+            <li><strong>Panela nº 18</strong><br>
+              Capacidade: 1,800 L<br>
+              Boca: 18 cm<br>
+              Altura: 8,7 cm
+            </li>
+
+            <li><strong>Panela nº 20</strong><br>
+              Capacidade: 2,450 L<br>
+              Boca: 20 cm<br>
+              Altura: 9,4 cm
+            </li>
+
+            <li><strong>Panela nº 22</strong><br>
+              Capacidade: 3,200 L<br>
+              Boca: 22 cm<br>
+              Altura: 10 cm
+            </li>
+
+            <li><strong>Panela nº 24</strong><br>
+              Capacidade: 4,000 L<br>
+              Boca: 24 cm<br>
+              Altura: 10,3 cm
+            </li>
+          </ul>
+
+          <h3>Conteúdo do Kit:</h3>
+          <p>5 panelas nos tamanhos 16, 18, 20, 22 e 24<br>
+          Todas acompanham tampa.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+    document.getElementById("ano").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="assets/js/main.js"></script>
+
+  <!-- SCRIPT DAS VARIAÇÕES -->
+  <script>
+    const selectCor = document.getElementById("cor");
+    const precoEl = document.querySelector(".preco");
+    const btnWhats = document.getElementById("btn-whats");
+
+    selectCor.addEventListener("change", () => {
+      const preco = selectCor.value;
+      const cor = selectCor.options[selectCor.selectedIndex].dataset.cor;
+
+      precoEl.textContent = `R$ ${preco.replace(".", ",")}`;
+
+      const mensagem = `Olá! Tenho interesse no produto: Jogo de caçarolas 5 peças alumínio fundido no valor de R$ 229,00 (Cor: ${cor})`;
+      btnWhats.href = `https://wa.me/5561994262451?text=${encodeURIComponent(mensagem)}`;
+    });
+  </script>
+
+  <!-- FOOTER -->
+    <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="ano"></span> R Store —Desenvolvido por _maklam(instagram).</p>
+    </div>
+  </footer>
+
+</body>
+</html>

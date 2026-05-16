@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Minha Lojinha - E-commerce</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+<header class="header">
+  <div class="header-content">
+    <div class="logo-area">
+      <a href="index.html" class="logo">
+        <img src="assets/img/icone.png" alt="Logo da loja">
+      </a>
+      <p class="endereco">Rua José Maria Vieira, 119, Bairro Santa Terezinha - Catalão - GO</p>
+    </div>
+  </div>
+</header>
+
+
+
+  <!-- BANNER -->
+  <section class="banner">
+    <div class="container">
+      <h1>O melhor para a sua casa!</h1>
+      <p>Os melhores produtos de Catalão</p>
+    </div>
+  </section>
+
+  <!-- Conheca os produtos -->
+  <section class="produtos">
+    <div class="container">
+      <h2>Conheça nossos Produtos:</h2>
+
+      <div class="grid-produtos">
+
+        <div class="produto">
+          <img src="assets/img/produtos/casalrosapink.jpg" alt="Jogo de Malha">
+          <h3>Lençóis em Malha 100% algodão<h3>
+          <p class="preco">A partir de R$ 64,99</p>
+        <a 
+            class="btn-add" 
+            href="lencol.html" 
+            target="_blank">
+            Saiba mais
+        </a>
+        </div>
+
+        <div class="produto">
+          <img src="assets/img/produtos/frigideira22_1.jpg" alt="Frigideira">
+          <h3>Frigideira de Alumínio Batido</h3>
+          <p class="preco">A partir de R$ 54,90</p>
+        <a 
+            class="btn-add" 
+            href="frigideira.html" 
+            target="_blank">
+            Saiba mais
+        </a>
+        </div>
+
+
+        <div class="produto">
+          <img src="assets/img/produtos/kitbatido1.jpg" alt="Produto 3">
+          <h3>Kit de Panelas de Al. Batido</h3>
+          <p class="preco">R$ 229,90</p>
+        <a 
+            class="btn-add" 
+            href="panelas.html" 
+            target="_blank">
+            Saiba Mais
+        </a>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="ano"></span> Jany Store — Desenvolvido por _maklam (instagram).</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById("ano").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
